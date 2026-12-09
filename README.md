@@ -33,6 +33,12 @@ The trained model was tested on sample images and a video to demonstrate fire an
 ## Limitations
 The model may not detect every instance correctly. Results can be affected by lighting, image quality, and environmental conditions. It is an academic prototype and not a replacement for certified fire safety systems.
 
+## Video Testing
+
+The trained YOLO11n model was also tested on a sample video. It processed video frames and generated an output video showing the fire and smoke detection results.
+
+Note: The sample output video is stored separately because of its large file size.
+
 ## Author
 Maryam Rustam Khan  
 Software Engineering Student  
